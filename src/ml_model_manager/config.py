@@ -1,5 +1,5 @@
 def create_config(    
-        
+
     name: str,
     description: str,
     parameters: dict, 
@@ -27,4 +27,3 @@ def create_config(
         "parameters": parameters
 
     }
-
